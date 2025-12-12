@@ -1,0 +1,1 @@
+# Modelo-de-rede-neural-LSTM-para-previs-o-de-ndices-setoriais-na-bolsa-de-valores-brasileira
